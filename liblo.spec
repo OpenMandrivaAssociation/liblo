@@ -7,7 +7,7 @@ Summary:	Open Sound Control protocol
 Name:		liblo
 Version:		0.36
 Release:		1
-License:		GPLv2+
+License:		GPL-2.0-or-later
 Group:		Sound
 Url:		https://liblo.sourceforge.net/
 Source0:	https://downloads.sourceforge.net/liblo/%{name}-%{version}.tar.gz
